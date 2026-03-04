@@ -1,0 +1,79 @@
+# FIXED
+
+ISR2.obj: ../ISR2.c
+ISR2.obj: ../ISR2.h
+ISR2.obj: ../Function.h
+ISR2.obj: ../ISR1.h
+ISR2.obj: ../Function.h
+ISR2.obj: ../ISR2.h
+ISR2.obj: C:/Users/Administrator/Desktop/Demo-Code\ -\ V1.1/10.Demo-LLC-VLoop-ADJ-2Z2P/DSP2803x_common/include/DSP28x_Project.h
+ISR2.obj: C:/Users/Administrator/Desktop/Demo-Code\ -\ V1.1/10.Demo-LLC-VLoop-ADJ-2Z2P/DSP2803x_common/include/DSP2803x_Cla_typedefs.h
+ISR2.obj: C:/Users/Administrator/Desktop/Demo-Code\ -\ V1.1/10.Demo-LLC-VLoop-ADJ-2Z2P/DSP2803x_headers/include/DSP2803x_Device.h
+ISR2.obj: C:/Users/Administrator/Desktop/Demo-Code\ -\ V1.1/10.Demo-LLC-VLoop-ADJ-2Z2P/DSP2803x_headers/include/DSP2803x_Adc.h
+ISR2.obj: C:/Users/Administrator/Desktop/Demo-Code\ -\ V1.1/10.Demo-LLC-VLoop-ADJ-2Z2P/DSP2803x_headers/include/DSP2803x_BootVars.h
+ISR2.obj: C:/Users/Administrator/Desktop/Demo-Code\ -\ V1.1/10.Demo-LLC-VLoop-ADJ-2Z2P/DSP2803x_headers/include/DSP2803x_DevEmu.h
+ISR2.obj: C:/Users/Administrator/Desktop/Demo-Code\ -\ V1.1/10.Demo-LLC-VLoop-ADJ-2Z2P/DSP2803x_headers/include/DSP2803x_Cla.h
+ISR2.obj: C:/Users/Administrator/Desktop/Demo-Code\ -\ V1.1/10.Demo-LLC-VLoop-ADJ-2Z2P/DSP2803x_headers/include/DSP2803x_Comp.h
+ISR2.obj: C:/Users/Administrator/Desktop/Demo-Code\ -\ V1.1/10.Demo-LLC-VLoop-ADJ-2Z2P/DSP2803x_headers/include/DSP2803x_CpuTimers.h
+ISR2.obj: C:/Users/Administrator/Desktop/Demo-Code\ -\ V1.1/10.Demo-LLC-VLoop-ADJ-2Z2P/DSP2803x_headers/include/DSP2803x_ECan.h
+ISR2.obj: C:/Users/Administrator/Desktop/Demo-Code\ -\ V1.1/10.Demo-LLC-VLoop-ADJ-2Z2P/DSP2803x_headers/include/DSP2803x_ECap.h
+ISR2.obj: C:/Users/Administrator/Desktop/Demo-Code\ -\ V1.1/10.Demo-LLC-VLoop-ADJ-2Z2P/DSP2803x_headers/include/DSP2803x_EPwm.h
+ISR2.obj: C:/Users/Administrator/Desktop/Demo-Code\ -\ V1.1/10.Demo-LLC-VLoop-ADJ-2Z2P/DSP2803x_headers/include/DSP2803x_EQep.h
+ISR2.obj: C:/Users/Administrator/Desktop/Demo-Code\ -\ V1.1/10.Demo-LLC-VLoop-ADJ-2Z2P/DSP2803x_headers/include/DSP2803x_Gpio.h
+ISR2.obj: C:/Users/Administrator/Desktop/Demo-Code\ -\ V1.1/10.Demo-LLC-VLoop-ADJ-2Z2P/DSP2803x_headers/include/DSP2803x_HRCap.h
+ISR2.obj: C:/Users/Administrator/Desktop/Demo-Code\ -\ V1.1/10.Demo-LLC-VLoop-ADJ-2Z2P/DSP2803x_headers/include/DSP2803x_I2c.h
+ISR2.obj: C:/Users/Administrator/Desktop/Demo-Code\ -\ V1.1/10.Demo-LLC-VLoop-ADJ-2Z2P/DSP2803x_headers/include/DSP2803x_Lin.h
+ISR2.obj: C:/Users/Administrator/Desktop/Demo-Code\ -\ V1.1/10.Demo-LLC-VLoop-ADJ-2Z2P/DSP2803x_headers/include/DSP2803x_NmiIntrupt.h
+ISR2.obj: C:/Users/Administrator/Desktop/Demo-Code\ -\ V1.1/10.Demo-LLC-VLoop-ADJ-2Z2P/DSP2803x_headers/include/DSP2803x_PieCtrl.h
+ISR2.obj: C:/Users/Administrator/Desktop/Demo-Code\ -\ V1.1/10.Demo-LLC-VLoop-ADJ-2Z2P/DSP2803x_headers/include/DSP2803x_PieVect.h
+ISR2.obj: C:/Users/Administrator/Desktop/Demo-Code\ -\ V1.1/10.Demo-LLC-VLoop-ADJ-2Z2P/DSP2803x_headers/include/DSP2803x_Spi.h
+ISR2.obj: C:/Users/Administrator/Desktop/Demo-Code\ -\ V1.1/10.Demo-LLC-VLoop-ADJ-2Z2P/DSP2803x_headers/include/DSP2803x_Sci.h
+ISR2.obj: C:/Users/Administrator/Desktop/Demo-Code\ -\ V1.1/10.Demo-LLC-VLoop-ADJ-2Z2P/DSP2803x_headers/include/DSP2803x_SysCtrl.h
+ISR2.obj: C:/Users/Administrator/Desktop/Demo-Code\ -\ V1.1/10.Demo-LLC-VLoop-ADJ-2Z2P/DSP2803x_headers/include/DSP2803x_XIntrupt.h
+ISR2.obj: C:/Users/Administrator/Desktop/Demo-Code\ -\ V1.1/10.Demo-LLC-VLoop-ADJ-2Z2P/DSP2803x_common/include/DSP2803x_Examples.h
+ISR2.obj: C:/Users/Administrator/Desktop/Demo-Code\ -\ V1.1/10.Demo-LLC-VLoop-ADJ-2Z2P/DSP2803x_common/include/DSP2803x_GlobalPrototypes.h
+ISR2.obj: C:/Users/Administrator/Desktop/Demo-Code\ -\ V1.1/10.Demo-LLC-VLoop-ADJ-2Z2P/DSP2803x_common/include/DSP2803x_EPwm_defines.h
+ISR2.obj: C:/Users/Administrator/Desktop/Demo-Code\ -\ V1.1/10.Demo-LLC-VLoop-ADJ-2Z2P/DSP2803x_common/include/DSP2803x_I2c_defines.h
+ISR2.obj: C:/Users/Administrator/Desktop/Demo-Code\ -\ V1.1/10.Demo-LLC-VLoop-ADJ-2Z2P/DSP2803x_common/include/DSP2803x_Cla_defines.h
+ISR2.obj: C:/Users/Administrator/Desktop/Demo-Code\ -\ V1.1/10.Demo-LLC-VLoop-ADJ-2Z2P/DSP2803x_common/include/DSP2803x_DefaultISR.h
+ISR2.obj: ../OLED.h
+ISR2.obj: ../SCIcom.h
+
+../ISR2.c: 
+../ISR2.h: 
+../Function.h: 
+../ISR1.h: 
+../Function.h: 
+../ISR2.h: 
+C:/Users/Administrator/Desktop/Demo-Code\ -\ V1.1/10.Demo-LLC-VLoop-ADJ-2Z2P/DSP2803x_common/include/DSP28x_Project.h: 
+C:/Users/Administrator/Desktop/Demo-Code\ -\ V1.1/10.Demo-LLC-VLoop-ADJ-2Z2P/DSP2803x_common/include/DSP2803x_Cla_typedefs.h: 
+C:/Users/Administrator/Desktop/Demo-Code\ -\ V1.1/10.Demo-LLC-VLoop-ADJ-2Z2P/DSP2803x_headers/include/DSP2803x_Device.h: 
+C:/Users/Administrator/Desktop/Demo-Code\ -\ V1.1/10.Demo-LLC-VLoop-ADJ-2Z2P/DSP2803x_headers/include/DSP2803x_Adc.h: 
+C:/Users/Administrator/Desktop/Demo-Code\ -\ V1.1/10.Demo-LLC-VLoop-ADJ-2Z2P/DSP2803x_headers/include/DSP2803x_BootVars.h: 
+C:/Users/Administrator/Desktop/Demo-Code\ -\ V1.1/10.Demo-LLC-VLoop-ADJ-2Z2P/DSP2803x_headers/include/DSP2803x_DevEmu.h: 
+C:/Users/Administrator/Desktop/Demo-Code\ -\ V1.1/10.Demo-LLC-VLoop-ADJ-2Z2P/DSP2803x_headers/include/DSP2803x_Cla.h: 
+C:/Users/Administrator/Desktop/Demo-Code\ -\ V1.1/10.Demo-LLC-VLoop-ADJ-2Z2P/DSP2803x_headers/include/DSP2803x_Comp.h: 
+C:/Users/Administrator/Desktop/Demo-Code\ -\ V1.1/10.Demo-LLC-VLoop-ADJ-2Z2P/DSP2803x_headers/include/DSP2803x_CpuTimers.h: 
+C:/Users/Administrator/Desktop/Demo-Code\ -\ V1.1/10.Demo-LLC-VLoop-ADJ-2Z2P/DSP2803x_headers/include/DSP2803x_ECan.h: 
+C:/Users/Administrator/Desktop/Demo-Code\ -\ V1.1/10.Demo-LLC-VLoop-ADJ-2Z2P/DSP2803x_headers/include/DSP2803x_ECap.h: 
+C:/Users/Administrator/Desktop/Demo-Code\ -\ V1.1/10.Demo-LLC-VLoop-ADJ-2Z2P/DSP2803x_headers/include/DSP2803x_EPwm.h: 
+C:/Users/Administrator/Desktop/Demo-Code\ -\ V1.1/10.Demo-LLC-VLoop-ADJ-2Z2P/DSP2803x_headers/include/DSP2803x_EQep.h: 
+C:/Users/Administrator/Desktop/Demo-Code\ -\ V1.1/10.Demo-LLC-VLoop-ADJ-2Z2P/DSP2803x_headers/include/DSP2803x_Gpio.h: 
+C:/Users/Administrator/Desktop/Demo-Code\ -\ V1.1/10.Demo-LLC-VLoop-ADJ-2Z2P/DSP2803x_headers/include/DSP2803x_HRCap.h: 
+C:/Users/Administrator/Desktop/Demo-Code\ -\ V1.1/10.Demo-LLC-VLoop-ADJ-2Z2P/DSP2803x_headers/include/DSP2803x_I2c.h: 
+C:/Users/Administrator/Desktop/Demo-Code\ -\ V1.1/10.Demo-LLC-VLoop-ADJ-2Z2P/DSP2803x_headers/include/DSP2803x_Lin.h: 
+C:/Users/Administrator/Desktop/Demo-Code\ -\ V1.1/10.Demo-LLC-VLoop-ADJ-2Z2P/DSP2803x_headers/include/DSP2803x_NmiIntrupt.h: 
+C:/Users/Administrator/Desktop/Demo-Code\ -\ V1.1/10.Demo-LLC-VLoop-ADJ-2Z2P/DSP2803x_headers/include/DSP2803x_PieCtrl.h: 
+C:/Users/Administrator/Desktop/Demo-Code\ -\ V1.1/10.Demo-LLC-VLoop-ADJ-2Z2P/DSP2803x_headers/include/DSP2803x_PieVect.h: 
+C:/Users/Administrator/Desktop/Demo-Code\ -\ V1.1/10.Demo-LLC-VLoop-ADJ-2Z2P/DSP2803x_headers/include/DSP2803x_Spi.h: 
+C:/Users/Administrator/Desktop/Demo-Code\ -\ V1.1/10.Demo-LLC-VLoop-ADJ-2Z2P/DSP2803x_headers/include/DSP2803x_Sci.h: 
+C:/Users/Administrator/Desktop/Demo-Code\ -\ V1.1/10.Demo-LLC-VLoop-ADJ-2Z2P/DSP2803x_headers/include/DSP2803x_SysCtrl.h: 
+C:/Users/Administrator/Desktop/Demo-Code\ -\ V1.1/10.Demo-LLC-VLoop-ADJ-2Z2P/DSP2803x_headers/include/DSP2803x_XIntrupt.h: 
+C:/Users/Administrator/Desktop/Demo-Code\ -\ V1.1/10.Demo-LLC-VLoop-ADJ-2Z2P/DSP2803x_common/include/DSP2803x_Examples.h: 
+C:/Users/Administrator/Desktop/Demo-Code\ -\ V1.1/10.Demo-LLC-VLoop-ADJ-2Z2P/DSP2803x_common/include/DSP2803x_GlobalPrototypes.h: 
+C:/Users/Administrator/Desktop/Demo-Code\ -\ V1.1/10.Demo-LLC-VLoop-ADJ-2Z2P/DSP2803x_common/include/DSP2803x_EPwm_defines.h: 
+C:/Users/Administrator/Desktop/Demo-Code\ -\ V1.1/10.Demo-LLC-VLoop-ADJ-2Z2P/DSP2803x_common/include/DSP2803x_I2c_defines.h: 
+C:/Users/Administrator/Desktop/Demo-Code\ -\ V1.1/10.Demo-LLC-VLoop-ADJ-2Z2P/DSP2803x_common/include/DSP2803x_Cla_defines.h: 
+C:/Users/Administrator/Desktop/Demo-Code\ -\ V1.1/10.Demo-LLC-VLoop-ADJ-2Z2P/DSP2803x_common/include/DSP2803x_DefaultISR.h: 
+../OLED.h: 
+../SCIcom.h: 

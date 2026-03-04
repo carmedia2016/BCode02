@@ -1,0 +1,1109 @@
+******************************************************************************
+             TMS320C2000 Linker PC v16.9.3                     
+******************************************************************************
+>> Linked Thu Sep 23 17:42:03 2021
+
+OUTPUT FILE NAME:   <Demo-LLC-VLoop-ADJ-PI.out>
+ENTRY POINT SYMBOL: "_c_int00"  address: 003f2e26
+
+
+MEMORY CONFIGURATION
+
+         name            origin    length      used     unused   attr    fill
+----------------------  --------  ---------  --------  --------  ----  --------
+PAGE 0:
+  RAML0                 00008000   00000800  0000011c  000006e4  RWIX
+  RAML1                 00008800   00000400  00000000  00000400  RWIX
+  OTP                   003d7800   00000400  00000000  00000400  RWIX
+  FLASHH                003e8000   00002000  00000000  00002000  RWIX
+  FLASHG                003ea000   00002000  00000000  00002000  RWIX
+  FLASHF                003ec000   00002000  00000000  00002000  RWIX
+  FLASHE                003ee000   00002000  00000000  00002000  RWIX
+  FLASHD                003f0000   00002000  0000011c  00001ee4  RWIX
+  FLASHC                003f2000   00002000  00001748  000008b8  RWIX
+  FLASHA                003f6000   00001f80  00000bb6  000013ca  RWIX
+  CSM_RSVD              003f7f80   00000076  00000076  00000000  RWIX
+  BEGIN                 003f7ff6   00000002  00000002  00000000  RWIX
+  CSM_PWL_P0            003f7ff8   00000008  00000008  00000000  RWIX
+  IQTABLES              003fe000   00000b50  00000000  00000b50  RWIX
+  IQTABLES2             003feb50   0000008c  00000000  0000008c  RWIX
+  IQTABLES3             003febdc   000000aa  00000000  000000aa  RWIX
+  ROM                   003ff27c   00000d44  00000000  00000d44  RWIX
+  RESET                 003fffc0   00000002  00000000  00000002  RWIX
+  VECTORS               003fffc2   0000003e  00000000  0000003e  RWIX
+
+PAGE 1:
+  BOOT_RSVD             00000000   00000050  00000000  00000050  RWIX
+  RAMM0                 00000050   000003b0  00000300  000000b0  RWIX
+  RAMM1                 00000400   00000400  00000000  00000400  RWIX
+  DEV_EMU               00000880   00000105  00000004  00000101  RWIX
+  SYS_PWR_CTL           00000985   00000003  00000003  00000000  RWIX
+  FLASH_REGS            00000a80   00000060  00000008  00000058  RWIX
+  CSM                   00000ae0   00000010  00000010  00000000  RWIX
+  ADC_RESULT            00000b00   00000020  00000020  00000000  RWIX
+  CPU_TIMER0            00000c00   00000008  00000008  00000000  RWIX
+  CPU_TIMER1            00000c08   00000008  00000008  00000000  RWIX
+  CPU_TIMER2            00000c10   00000008  00000008  00000000  RWIX
+  PIE_CTRL              00000ce0   00000020  0000001a  00000006  RWIX
+  PIE_VECT              00000d00   00000100  00000100  00000000  RWIX
+  CLA1                  00001400   00000080  00000040  00000040  RWIX
+  ECANA                 00006000   00000040  00000034  0000000c  RWIX
+  ECANA_LAM             00006040   00000040  00000040  00000000  RWIX
+  ECANA_MOTS            00006080   00000040  00000040  00000000  RWIX
+  ECANA_MOTO            000060c0   00000040  00000040  00000000  RWIX
+  ECANA_MBOX            00006100   00000100  00000100  00000000  RWIX
+  COMP1                 00006400   00000020  00000014  0000000c  RWIX
+  COMP2                 00006420   00000020  00000014  0000000c  RWIX
+  COMP3                 00006440   00000020  00000014  0000000c  RWIX
+  EPWM1                 00006800   00000040  00000040  00000000  RWIX
+  EPWM2                 00006840   00000040  00000040  00000000  RWIX
+  EPWM3                 00006880   00000040  00000040  00000000  RWIX
+  EPWM4                 000068c0   00000040  00000040  00000000  RWIX
+  EPWM5                 00006900   00000040  00000040  00000000  RWIX
+  EPWM6                 00006940   00000040  00000040  00000000  RWIX
+  EPWM7                 00006980   00000040  00000040  00000000  RWIX
+  ECAP1                 00006a00   00000020  00000020  00000000  RWIX
+  HRCAP1                00006ac0   00000020  00000020  00000000  RWIX
+  HRCAP2                00006ae0   00000020  00000020  00000000  RWIX
+  EQEP1                 00006b00   00000040  00000040  00000000  RWIX
+  LINA                  00006c00   00000080  0000004a  00000036  RWIX
+  GPIOCTRL              00006f80   00000040  00000040  00000000  RWIX
+  GPIODAT               00006fc0   00000020  00000020  00000000  RWIX
+  GPIOINT               00006fe0   00000020  0000000c  00000014  RWIX
+  SYSTEM                00007010   00000020  00000020  00000000  RWIX
+  SPIA                  00007040   00000010  00000010  00000000  RWIX
+  SCIA                  00007050   00000010  00000010  00000000  RWIX
+  NMIINTRUPT            00007060   00000010  00000010  00000000  RWIX
+  XINTRUPT              00007070   00000010  00000010  00000000  RWIX
+  ADC                   00007100   00000080  00000050  00000030  RWIX
+  SPIB                  00007740   00000010  00000010  00000000  RWIX
+  I2CA                  00007900   00000040  00000022  0000001e  RWIX
+  RAML2                 00008c00   00001000  00000756  000008aa  RWIX
+  RAML3                 00009c00   00000400  00000000  00000400  RWIX
+  PARTID                003d7e80   00000001  00000001  00000000  RWIX
+  FLASHB                003f4000   00002000  00000000  00002000  RWIX
+  CSM_PWL               003f7ff8   00000008  00000008  00000000  RWIX
+
+
+SECTION ALLOCATION MAP
+
+ output                                  attributes/
+section   page    origin      length       input sections
+--------  ----  ----------  ----------   ----------------
+ramfuncs   0    003f0000    0000011c     RUN ADDR = 00008000
+                  003f0000    000000d4     ISR1.obj (ramfuncs)
+                  003f00d4    00000029     ISR1.obj (ramfuncs:retain)
+                  003f00fd    0000001b     DSP2803x_SysCtrl.obj (ramfuncs)
+                  003f0118    00000004     DSP2803x_usDelay.obj (ramfuncs)
+
+.text      0    003f2000    00001008     
+                  003f2000    00000464     Oled.obj (.text)
+                  003f2464    00000290     main.obj (.text)
+                  003f26f4    0000025b     Function.obj (.text)
+                  003f294f    0000017c     DSP2803x_DefaultIsr.obj (.text:retain)
+                  003f2acb    00000144     DSP2803x_SysCtrl.obj (.text)
+                  003f2c0f    0000010d     SCIcom.obj (.text)
+                  003f2d1c    000000b0     ISR2.obj (.text)
+                  003f2dcc    0000005a     rts2800_ml.lib : fs_mpy28.obj (.text)
+                  003f2e26    00000054                    : boot28.obj (.text)
+                  003f2e7a    0000004d     SCIcom.obj (.text:retain)
+                  003f2ec7    00000029     ISR2.obj (.text:retain)
+                  003f2ef0    00000029     rts2800_ml.lib : exit.obj (.text)
+                  003f2f19    00000029                    : fs_tol28.obj (.text)
+                  003f2f42    00000028     DSP2803x_PieCtrl.obj (.text)
+                  003f2f6a    00000026     DSP2803x_PieVect.obj (.text)
+                  003f2f90    00000024     rts2800_ml.lib : cpy_tbl.obj (.text)
+                  003f2fb4    0000001d                    : memcpy.obj (.text)
+                  003f2fd1    00000019                    : args_main.obj (.text)
+                  003f2fea    00000009                    : _lock.obj (.text)
+                  003f2ff3    00000008     DSP2803x_CodeStartBranch.obj (.text)
+                  003f2ffb    00000007     DSP2803x_DisInt.obj (.text)
+                  003f3002    00000003     DSP2803x_DBGIER.obj (.text)
+                  003f3005    00000002     rts2800_ml.lib : pre_init.obj (.text)
+                  003f3007    00000001                    : startup.obj (.text)
+
+.cinit     0    003f3008    00000740     
+                  003f3008    0000068e     Oled.obj (.cinit)
+                  003f3696    0000004b     Function.obj (.cinit)
+                  003f36e1    00000027     ISR1.obj (.cinit)
+                  003f3708    00000018     SCIcom.obj (.cinit)
+                  003f3720    0000000e     ISR2.obj (.cinit)
+                  003f372e    0000000e     rts2800_ml.lib : exit.obj (.cinit)
+                  003f373c    00000005                    : _lock.obj (.cinit:__lock)
+                  003f3741    00000005                    : _lock.obj (.cinit:__unlock)
+                  003f3746    00000002     --HOLE-- [fill = 0]
+
+.pinit     0    003f2000    00000000     UNINITIALIZED
+
+.econst    0    003f6000    00000bb6     
+                  003f6000    000005f0     Oled.obj (.econst:.string:_F8X16)
+                  003f65f0    00000228     Oled.obj (.econst:_F6x8)
+                  003f6818    00000200     Function.obj (.econst:_Temper)
+                  003f6a18    00000100     DSP2803x_PieVect.obj (.econst:_PieVectTableInit)
+                  003f6b18    0000009e     Oled.obj (.econst:.string)
+
+csm_rsvd   0    003f7f80    00000076     
+                  003f7f80    00000076     DSP2803x_CSMPasswords.obj (csm_rsvd)
+
+codestart 
+*          0    003f7ff6    00000002     
+                  003f7ff6    00000002     DSP2803x_CodeStartBranch.obj (codestart)
+
+csmpasswds 
+*          0    003f7ff8    00000008     
+                  003f7ff8    00000008     DSP2803x_CSMPasswords.obj (csmpasswds)
+
+.stack     1    00000050    00000300     UNINITIALIZED
+                  00000050    00000300     --HOLE--
+
+.ebss      1    00008c00    00000756     UNINITIALIZED
+                  00008c00    000006c0     Oled.obj (.ebss)
+                  000092c0    00000028     ISR1.obj (.ebss)
+                  000092e8    00000018     DSP2803x_CpuTimers.obj (.ebss)
+                  00009300    00000025     SCIcom.obj (.ebss)
+                  00009325    00000001     --HOLE--
+                  00009326    00000016     Function.obj (.ebss)
+                  0000933c    00000002     DSP2803x_Lin.obj (.ebss)
+                  0000933e    00000002     rts2800_ml.lib : _lock.obj (.ebss:__lock)
+                  00009340    0000000e     ISR2.obj (.ebss)
+                  0000934e    00000006     rts2800_ml.lib : exit.obj (.ebss)
+                  00009354    00000002                    : _lock.obj (.ebss:__unlock)
+
+.reset     0    003fffc0    00000002     DSECT
+                  003fffc0    00000002     rts2800_ml.lib : boot28.obj (.reset)
+
+vectors    0    003fffc2    00000000     DSECT
+
+DevEmuRegsFile 
+*          1    00000880    00000004     UNINITIALIZED
+                  00000880    00000004     DSP2803x_GlobalVariableDefs.obj (DevEmuRegsFile)
+
+SysPwrCtrlRegsFile 
+*          1    00000985    00000003     UNINITIALIZED
+                  00000985    00000003     DSP2803x_GlobalVariableDefs.obj (SysPwrCtrlRegsFile)
+
+FlashRegsFile 
+*          1    00000a80    00000008     UNINITIALIZED
+                  00000a80    00000008     DSP2803x_GlobalVariableDefs.obj (FlashRegsFile)
+
+CsmRegsFile 
+*          1    00000ae0    00000010     UNINITIALIZED
+                  00000ae0    00000010     DSP2803x_GlobalVariableDefs.obj (CsmRegsFile)
+
+AdcResultFile 
+*          1    00000b00    00000020     UNINITIALIZED
+                  00000b00    00000020     DSP2803x_GlobalVariableDefs.obj (AdcResultFile)
+
+CpuTimer0RegsFile 
+*          1    00000c00    00000008     UNINITIALIZED
+                  00000c00    00000008     DSP2803x_GlobalVariableDefs.obj (CpuTimer0RegsFile)
+
+CpuTimer1RegsFile 
+*          1    00000c08    00000008     UNINITIALIZED
+                  00000c08    00000008     DSP2803x_GlobalVariableDefs.obj (CpuTimer1RegsFile)
+
+CpuTimer2RegsFile 
+*          1    00000c10    00000008     UNINITIALIZED
+                  00000c10    00000008     DSP2803x_GlobalVariableDefs.obj (CpuTimer2RegsFile)
+
+PieCtrlRegsFile 
+*          1    00000ce0    0000001a     UNINITIALIZED
+                  00000ce0    0000001a     DSP2803x_GlobalVariableDefs.obj (PieCtrlRegsFile)
+
+PieVectTableFile 
+*          1    00000d00    00000100     UNINITIALIZED
+                  00000d00    00000100     DSP2803x_GlobalVariableDefs.obj (PieVectTableFile)
+
+EmuKeyVar 
+*          1    00000d00    00000001     UNINITIALIZED
+                  00000d00    00000001     DSP2803x_GlobalVariableDefs.obj (EmuKeyVar)
+
+EmuBModeVar 
+*          1    00000d01    00000001     UNINITIALIZED
+                  00000d01    00000001     DSP2803x_GlobalVariableDefs.obj (EmuBModeVar)
+
+FlashCallbackVar 
+*          1    00000d02    00000002     UNINITIALIZED
+                  00000d02    00000002     DSP2803x_GlobalVariableDefs.obj (FlashCallbackVar)
+
+FlashScalingVar 
+*          1    00000d04    00000002     UNINITIALIZED
+                  00000d04    00000002     DSP2803x_GlobalVariableDefs.obj (FlashScalingVar)
+
+Cla1RegsFile 
+*          1    00001400    00000040     UNINITIALIZED
+                  00001400    00000040     DSP2803x_GlobalVariableDefs.obj (Cla1RegsFile)
+
+ECanaRegsFile 
+*          1    00006000    00000034     UNINITIALIZED
+                  00006000    00000034     DSP2803x_GlobalVariableDefs.obj (ECanaRegsFile)
+
+ECanaLAMRegsFile 
+*          1    00006040    00000040     UNINITIALIZED
+                  00006040    00000040     DSP2803x_GlobalVariableDefs.obj (ECanaLAMRegsFile)
+
+ECanaMOTSRegsFile 
+*          1    00006080    00000040     UNINITIALIZED
+                  00006080    00000040     DSP2803x_GlobalVariableDefs.obj (ECanaMOTSRegsFile)
+
+ECanaMOTORegsFile 
+*          1    000060c0    00000040     UNINITIALIZED
+                  000060c0    00000040     DSP2803x_GlobalVariableDefs.obj (ECanaMOTORegsFile)
+
+ECanaMboxesFile 
+*          1    00006100    00000100     UNINITIALIZED
+                  00006100    00000100     DSP2803x_GlobalVariableDefs.obj (ECanaMboxesFile)
+
+Comp1RegsFile 
+*          1    00006400    00000014     UNINITIALIZED
+                  00006400    00000014     DSP2803x_GlobalVariableDefs.obj (Comp1RegsFile)
+
+Comp2RegsFile 
+*          1    00006420    00000014     UNINITIALIZED
+                  00006420    00000014     DSP2803x_GlobalVariableDefs.obj (Comp2RegsFile)
+
+Comp3RegsFile 
+*          1    00006440    00000014     UNINITIALIZED
+                  00006440    00000014     DSP2803x_GlobalVariableDefs.obj (Comp3RegsFile)
+
+EPwm1RegsFile 
+*          1    00006800    00000040     UNINITIALIZED
+                  00006800    00000040     DSP2803x_GlobalVariableDefs.obj (EPwm1RegsFile)
+
+EPwm2RegsFile 
+*          1    00006840    00000040     UNINITIALIZED
+                  00006840    00000040     DSP2803x_GlobalVariableDefs.obj (EPwm2RegsFile)
+
+EPwm3RegsFile 
+*          1    00006880    00000040     UNINITIALIZED
+                  00006880    00000040     DSP2803x_GlobalVariableDefs.obj (EPwm3RegsFile)
+
+EPwm4RegsFile 
+*          1    000068c0    00000040     UNINITIALIZED
+                  000068c0    00000040     DSP2803x_GlobalVariableDefs.obj (EPwm4RegsFile)
+
+EPwm5RegsFile 
+*          1    00006900    00000040     UNINITIALIZED
+                  00006900    00000040     DSP2803x_GlobalVariableDefs.obj (EPwm5RegsFile)
+
+EPwm6RegsFile 
+*          1    00006940    00000040     UNINITIALIZED
+                  00006940    00000040     DSP2803x_GlobalVariableDefs.obj (EPwm6RegsFile)
+
+EPwm7RegsFile 
+*          1    00006980    00000040     UNINITIALIZED
+                  00006980    00000040     DSP2803x_GlobalVariableDefs.obj (EPwm7RegsFile)
+
+ECap1RegsFile 
+*          1    00006a00    00000020     UNINITIALIZED
+                  00006a00    00000020     DSP2803x_GlobalVariableDefs.obj (ECap1RegsFile)
+
+HRCap1RegsFile 
+*          1    00006ac0    00000020     UNINITIALIZED
+                  00006ac0    00000020     DSP2803x_GlobalVariableDefs.obj (HRCap1RegsFile)
+
+HRCap2RegsFile 
+*          1    00006ae0    00000020     UNINITIALIZED
+                  00006ae0    00000020     DSP2803x_GlobalVariableDefs.obj (HRCap2RegsFile)
+
+EQep1RegsFile 
+*          1    00006b00    00000040     UNINITIALIZED
+                  00006b00    00000040     DSP2803x_GlobalVariableDefs.obj (EQep1RegsFile)
+
+LinaRegsFile 
+*          1    00006c00    0000004a     UNINITIALIZED
+                  00006c00    0000004a     DSP2803x_GlobalVariableDefs.obj (LinaRegsFile)
+
+GpioCtrlRegsFile 
+*          1    00006f80    00000040     UNINITIALIZED
+                  00006f80    00000040     DSP2803x_GlobalVariableDefs.obj (GpioCtrlRegsFile)
+
+GpioDataRegsFile 
+*          1    00006fc0    00000020     UNINITIALIZED
+                  00006fc0    00000020     DSP2803x_GlobalVariableDefs.obj (GpioDataRegsFile)
+
+GpioIntRegsFile 
+*          1    00006fe0    0000000c     UNINITIALIZED
+                  00006fe0    0000000c     DSP2803x_GlobalVariableDefs.obj (GpioIntRegsFile)
+
+SysCtrlRegsFile 
+*          1    00007010    00000020     UNINITIALIZED
+                  00007010    00000020     DSP2803x_GlobalVariableDefs.obj (SysCtrlRegsFile)
+
+SpiaRegsFile 
+*          1    00007040    00000010     UNINITIALIZED
+                  00007040    00000010     DSP2803x_GlobalVariableDefs.obj (SpiaRegsFile)
+
+SciaRegsFile 
+*          1    00007050    00000010     UNINITIALIZED
+                  00007050    00000010     DSP2803x_GlobalVariableDefs.obj (SciaRegsFile)
+
+NmiIntruptRegsFile 
+*          1    00007060    00000010     UNINITIALIZED
+                  00007060    00000010     DSP2803x_GlobalVariableDefs.obj (NmiIntruptRegsFile)
+
+XIntruptRegsFile 
+*          1    00007070    00000010     UNINITIALIZED
+                  00007070    00000010     DSP2803x_GlobalVariableDefs.obj (XIntruptRegsFile)
+
+AdcRegsFile 
+*          1    00007100    00000050     UNINITIALIZED
+                  00007100    00000050     DSP2803x_GlobalVariableDefs.obj (AdcRegsFile)
+
+SpibRegsFile 
+*          1    00007740    00000010     UNINITIALIZED
+                  00007740    00000010     DSP2803x_GlobalVariableDefs.obj (SpibRegsFile)
+
+I2caRegsFile 
+*          1    00007900    00000022     UNINITIALIZED
+                  00007900    00000022     DSP2803x_GlobalVariableDefs.obj (I2caRegsFile)
+
+PartIdRegsFile 
+*          1    003d7e80    00000001     UNINITIALIZED
+                  003d7e80    00000001     DSP2803x_GlobalVariableDefs.obj (PartIdRegsFile)
+
+CsmPwlFile 
+*          1    003f7ff8    00000008     UNINITIALIZED
+                  003f7ff8    00000008     DSP2803x_GlobalVariableDefs.obj (CsmPwlFile)
+
+MODULE SUMMARY
+
+       Module                            code   initialized data   uninitialized data
+       ------                            ----   ----------------   ------------------
+    .\
+       Oled.obj                          1124   3908               1728              
+       Function.obj                      603    587                22                
+       main.obj                          656    0                  0                 
+       ISR1.obj                          506    39                 40                
+       SCIcom.obj                        346    24                 37                
+       ISR2.obj                          217    14                 14                
+    +--+---------------------------------+------+------------------+--------------------+
+       Total:                            3452   4572               1841              
+                                                                                     
+    .\DSP2803x_common\source\
+       DSP2803x_DefaultIsr.obj           380    0                  0                 
+       DSP2803x_SysCtrl.obj              378    0                  0                 
+       DSP2803x_PieVect.obj              38     256                0                 
+       DSP2803x_CSMPasswords.obj         0      126                0                 
+       DSP2803x_PieCtrl.obj              40     0                  0                 
+       DSP2803x_CpuTimers.obj            0      0                  24                
+       DSP2803x_CodeStartBranch.obj      10     0                  0                 
+       DSP2803x_usDelay.obj              8      0                  0                 
+       DSP2803x_DisInt.obj               7      0                  0                 
+       DSP2803x_DBGIER.obj               3      0                  0                 
+       DSP2803x_Lin.obj                  0      0                  2                 
+    +--+---------------------------------+------+------------------+--------------------+
+       Total:                            864    382                26                
+                                                                                     
+    .\DSP2803x_headers\source\
+       DSP2803x_GlobalVariableDefs.obj   0      0                  2024              
+    +--+---------------------------------+------+------------------+--------------------+
+       Total:                            0      0                  2024              
+                                                                                     
+    C:\ti\ccsv7\tools\compiler\ti-cgt-c2000_16.9.3.LTS\lib\rts2800_ml.lib
+       fs_mpy28.obj                      90     0                  0                 
+       boot28.obj                        84     0                  0                 
+       exit.obj                          41     14                 6                 
+       fs_tol28.obj                      41     0                  0                 
+       cpy_tbl.obj                       36     0                  0                 
+       memcpy.obj                        29     0                  0                 
+       args_main.obj                     25     0                  0                 
+       _lock.obj                         9      10                 4                 
+       pre_init.obj                      2      0                  0                 
+       startup.obj                       1      0                  0                 
+    +--+---------------------------------+------+------------------+--------------------+
+       Total:                            358    24                 10                
+                                                                                     
+       Stack:                            0      0                  768               
+    +--+---------------------------------+------+------------------+--------------------+
+       Grand Total:                      4674   4978               4669              
+
+
+GLOBAL DATA SYMBOLS: SORTED BY DATA PAGE
+
+address     data page           name
+--------    ----------------    ----
+00000050       1 (00000040)     __stack
+
+00000880      22 (00000880)     _DevEmuRegs
+
+00000985      26 (00000980)     _SysPwrCtrlRegs
+
+00000a80      2a (00000a80)     _FlashRegs
+
+00000ae0      2b (00000ac0)     _CsmRegs
+
+00000b00      2c (00000b00)     _AdcResult
+
+00000c00      30 (00000c00)     _CpuTimer0Regs
+00000c08      30 (00000c00)     _CpuTimer1Regs
+00000c10      30 (00000c00)     _CpuTimer2Regs
+
+00000ce0      33 (00000cc0)     _PieCtrlRegs
+
+00000d00      34 (00000d00)     _EmuKey
+00000d00      34 (00000d00)     _PieVectTable
+00000d01      34 (00000d00)     _EmuBMode
+00000d02      34 (00000d00)     _Flash_CallbackPtr
+00000d04      34 (00000d00)     _Flash_CPUScaleFactor
+
+00001400      50 (00001400)     _Cla1Regs
+
+00006000     180 (00006000)     _ECanaRegs
+
+00006040     181 (00006040)     _ECanaLAMRegs
+
+00006080     182 (00006080)     _ECanaMOTSRegs
+
+000060c0     183 (000060c0)     _ECanaMOTORegs
+
+00006100     184 (00006100)     _ECanaMboxes
+
+00006400     190 (00006400)     _Comp1Regs
+00006420     190 (00006400)     _Comp2Regs
+
+00006440     191 (00006440)     _Comp3Regs
+
+00006800     1a0 (00006800)     _EPwm1Regs
+
+00006840     1a1 (00006840)     _EPwm2Regs
+
+00006880     1a2 (00006880)     _EPwm3Regs
+
+000068c0     1a3 (000068c0)     _EPwm4Regs
+
+00006900     1a4 (00006900)     _EPwm5Regs
+
+00006940     1a5 (00006940)     _EPwm6Regs
+
+00006980     1a6 (00006980)     _EPwm7Regs
+
+00006a00     1a8 (00006a00)     _ECap1Regs
+
+00006ac0     1ab (00006ac0)     _HRCap1Regs
+00006ae0     1ab (00006ac0)     _HRCap2Regs
+
+00006b00     1ac (00006b00)     _EQep1Regs
+
+00006c00     1b0 (00006c00)     _LinaRegs
+
+00006f80     1be (00006f80)     _GpioCtrlRegs
+
+00006fc0     1bf (00006fc0)     _GpioDataRegs
+00006fe0     1bf (00006fc0)     _GpioIntRegs
+
+00007010     1c0 (00007000)     _SysCtrlRegs
+
+00007040     1c1 (00007040)     _SpiaRegs
+00007050     1c1 (00007040)     _SciaRegs
+00007060     1c1 (00007040)     _NmiIntruptRegs
+00007070     1c1 (00007040)     _XIntruptRegs
+
+00007100     1c4 (00007100)     _AdcRegs
+
+00007740     1dd (00007740)     _SpibRegs
+
+00007900     1e4 (00007900)     _I2caRegs
+
+00008c01     230 (00008c00)     _OledCnt
+
+00008c40     231 (00008c40)     _F16x16
+
+00008ec0     23b (00008ec0)     _BMP1
+
+000092ce     24b (000092c0)     _SADC
+000092e8     24b (000092c0)     _CpuTimer1
+000092f0     24b (000092c0)     _CpuTimer2
+000092f8     24b (000092c0)     _CpuTimer0
+
+00009300     24c (00009300)     _TxFlag
+00009302     24c (00009300)     _PFCData
+00009306     24c (00009300)     _Frame2
+0000930c     24c (00009300)     _Frame1
+00009312     24c (00009300)     _TxData
+0000931a     24c (00009300)     _SciReg
+00009326     24c (00009300)     _OppFlag
+00009328     24c (00009300)     _STState
+00009329     24c (00009300)     _RsingInitFlag
+0000933c     24c (00009300)     _P1
+0000933d     24c (00009300)     _P0
+0000933e     24c (00009300)     __lock
+
+00009342     24d (00009340)     _DF
+00009346     24d (00009340)     _ID2DCtrValue
+0000934e     24d (00009340)     ___TI_enable_exit_profile_output
+00009350     24d (00009340)     ___TI_cleanup_ptr
+00009352     24d (00009340)     ___TI_dtors_ptr
+00009354     24d (00009340)     __unlock
+
+003d7e80    f5fa (003d7e80)     _PartIdRegs
+
+003f6000    fd80 (003f6000)     _F8X16
+
+003f65f0    fd97 (003f65c0)     _F6x8
+
+003f6818    fda0 (003f6800)     _Temper
+
+003f6a18    fda8 (003f6a00)     _PieVectTableInit
+
+003f7ff8    fdff (003f7fc0)     _CsmPwl
+
+
+GLOBAL SYMBOLS: SORTED ALPHABETICALLY BY Name 
+
+page  address   name                            
+----  -------   ----                            
+0     003f2000  .text                           
+0     003f2ef0  C$$EXIT                         
+0     003f2dcc  FS$$MPY                         
+0     003f2f19  FS$$TOL                         
+0     003f29ae  _ADCINT1_ISR                    
+0     003f29b3  _ADCINT2_ISR                    
+0     003f2a67  _ADCINT3_ISR                    
+0     003f2a6c  _ADCINT4_ISR                    
+0     003f2a71  _ADCINT5_ISR                    
+0     003f2a76  _ADCINT6_ISR                    
+0     003f2a7b  _ADCINT7_ISR                    
+0     003f2a80  _ADCINT8_ISR                    
+0     003f29c2  _ADCINT9_ISR                    
+0     003f262d  _ADCInit                        
+0     00008000  _ADCSample                      
+1     00007100  _AdcRegs                        
+1     00000b00  _AdcResult                      
+1     00008ec0  _BMP1                           
+0     0000808c  _BurstCtl                       
+0     003f2a85  _CLA1_INT1_ISR                  
+0     003f2a8a  _CLA1_INT2_ISR                  
+0     003f2a8f  _CLA1_INT3_ISR                  
+0     003f2a94  _CLA1_INT4_ISR                  
+0     003f2a99  _CLA1_INT5_ISR                  
+0     003f2a9e  _CLA1_INT6_ISR                  
+0     003f2aa3  _CLA1_INT7_ISR                  
+0     003f2aa8  _CLA1_INT8_ISR                  
+0     003f27cd  _CanOutEn                       
+1     00001400  _Cla1Regs                       
+1     00006400  _Comp1Regs                      
+1     00006420  _Comp2Regs                      
+1     00006440  _Comp3Regs                      
+1     000092f8  _CpuTimer0                      
+1     00000c00  _CpuTimer0Regs                  
+1     000092e8  _CpuTimer1                      
+1     00000c08  _CpuTimer1Regs                  
+1     000092f0  _CpuTimer2                      
+1     00000c10  _CpuTimer2Regs                  
+1     003f7ff8  _CsmPwl                         
+1     00000ae0  _CsmRegs                        
+0     003f2b88  _CsmUnlock                      
+0     003f2959  _DATALOG_ISR                    
+1     00009342  _DF                             
+0     003f2ffb  _DSP28x_DisableInt              
+0     003f2fff  _DSP28x_RestoreInt              
+0     00008118  _DSP28x_usDelay                 
+1     00000880  _DevEmuRegs                     
+0     003f2aef  _DisableDog                     
+0     003f2a5d  _ECAN0INTA_ISR                  
+0     003f2a62  _ECAN1INTA_ISR                  
+0     003f2a17  _ECAP1_INT_ISR                  
+1     00006040  _ECanaLAMRegs                   
+1     000060c0  _ECanaMOTORegs                  
+1     00006080  _ECanaMOTSRegs                  
+1     00006100  _ECanaMboxes                    
+1     00006000  _ECanaRegs                      
+1     00006a00  _ECap1Regs                      
+0     003f2abc  _EMPTY_ISR                      
+0     003f2963  _EMUINT_ISR                     
+0     003f29f4  _EPWM1_INT_ISR                  
+0     003f29d1  _EPWM1_TZINT_ISR                
+0     003f29f9  _EPWM2_INT_ISR                  
+0     003f29d6  _EPWM2_TZINT_ISR                
+0     003f29fe  _EPWM3_INT_ISR                  
+0     003f29db  _EPWM3_TZINT_ISR                
+0     003f2a03  _EPWM4_INT_ISR                  
+0     003f29e0  _EPWM4_TZINT_ISR                
+0     003f2a08  _EPWM5_INT_ISR                  
+0     003f29e5  _EPWM5_TZINT_ISR                
+0     003f2a0d  _EPWM6_INT_ISR                  
+0     003f29ea  _EPWM6_TZINT_ISR                
+0     003f2a12  _EPWM7_INT_ISR                  
+0     003f29ef  _EPWM7_TZINT_ISR                
+0     003f2573  _EPWMInit                       
+1     00006800  _EPwm1Regs                      
+1     00006840  _EPwm2Regs                      
+1     00006880  _EPwm3Regs                      
+1     000068c0  _EPwm4Regs                      
+1     00006900  _EPwm5Regs                      
+1     00006940  _EPwm6Regs                      
+1     00006980  _EPwm7Regs                      
+0     003f2a26  _EQEP1_INT_ISR                  
+1     00006b00  _EQep1Regs                      
+1     00000d01  _EmuBMode                       
+1     00000d00  _EmuKey                         
+0     003f2f61  _EnableInterrupts               
+0     003f2bf9  _ExtOscSel                      
+1     00008c40  _F16x16                         
+0     003f65f0  _F6x8                           
+0     003f6000  _F8X16                          
+0     000080cd  _FastProtection                 
+1     00000a80  _FlashRegs                      
+1     00000d04  _Flash_CPUScaleFactor           
+1     00000d02  _Flash_CallbackPtr              
+1     0000930c  _Frame1                         
+1     00009306  _Frame2                         
+0     003f2c94  _FrameBuild                     
+0     003f2c54  _FrameSent                      
+0     003f2676  _GPIOInit                       
+1     00006f80  _GpioCtrlRegs                   
+1     00006fc0  _GpioDataRegs                   
+1     00006fe0  _GpioIntRegs                    
+0     003f2a1c  _HRCAP1_INT_ISR                 
+0     003f2a21  _HRCAP2_INT_ISR                 
+1     00006ac0  _HRCap1Regs                     
+1     00006ae0  _HRCap2Regs                     
+0     003f27fc  _HwOpp                          
+0     003f26c7  _I2CA_Init                      
+0     003f2a3f  _I2CINT1A_ISR                   
+0     003f2a44  _I2CINT2A_ISR                   
+1     00007900  _I2caRegs                       
+1     00009346  _ID2DCtrValue                   
+0     003f296d  _ILLEGAL_ISR                    
+0     003f294f  _INT13_ISR                      
+0     003f2954  _INT14_ISR                      
+0     003f2ec7  _ISR_200Hz                      
+0     000080d4  _ISR_20US                       
+0     003f2e7a  _ISR_SCI                        
+0     000080fd  _InitFlash                      
+0     003f2b4c  _InitPeripheralClocks           
+0     003f2f42  _InitPieCtrl                    
+0     003f2f6a  _InitPieVectTable               
+0     003f2af7  _InitPll                        
+0     003f2acb  _InitSysCtrl                    
+0     003f2bb9  _IntOsc1Sel                     
+0     003f2bc9  _IntOsc2Sel                     
+0     003f2707  _IoutOffsetCal                  
+0     003f2d81  _LEDShow                        
+0     003f2a53  _LIN0INTA_ISR                   
+0     003f2a58  _LIN1INTA_ISR                   
+0     003f2ab7  _LUF_ISR                        
+0     003f2ab2  _LVF_ISR                        
+1     00006c00  _LinaRegs                       
+0     003f21ef  _MX_OLED_Init                   
+0     003f2c0f  _MesRxCmd                       
+0     003f2c1e  _MesStore                       
+0     003f2968  _NMI_ISR                        
+1     00007060  _NmiIntruptRegs                 
+0     003f2000  _OLEDShow                       
+0     003f23fb  _OLEDShowData                   
+0     003f2263  _OLED_CLS                       
+0     003f2325  _OLED_DrawBMP                   
+0     003f2242  _OLED_Fill                      
+0     003f2190  _OLED_Init                      
+0     003f2276  _OLED_OFF                       
+0     003f226c  _OLED_ON                        
+0     003f222e  _OLED_SetPos                    
+0     003f22f4  _OLED_ShowCN                    
+0     003f2350  _OLED_ShowChar                  
+0     003f23bb  _OLED_ShowNum                   
+0     003f2280  _OLED_ShowStr                   
+1     00008c01  _OledCnt                        
+1     00009326  _OppFlag                        
+1     0000933d  _P0                             
+1     0000933c  _P1                             
+1     00009302  _PFCData                        
+0     003f27df  _PFCokCheck                     
+0     003f2ac1  _PIE_RESERVED                   
+0     003f293a  _PWMDAC                         
+0     003f2926  _PWMDis                         
+0     003f2918  _PWMEn                          
+1     003d7e80  _PartIdRegs                     
+1     00000ce0  _PieCtrlRegs                    
+1     00000d00  _PieVectTable                   
+0     003f6a18  _PieVectTableInit               
+0     003f295e  _RTOSINT_ISR                    
+abs   0000011c  _RamfuncsLoadSize               
+0     003f0000  _RamfuncsLoadStart              
+0     00008000  _RamfuncsRunStart               
+0     000080a4  _RegReflash                     
+1     00009329  _RsingInitFlag                  
+1     000092ce  _SADC                           
+0     003f2699  _SCIInit                        
+0     003f2a49  _SCIRXINTA_ISR                  
+0     003f2a4e  _SCITXINTA_ISR                  
+0     003f2cf4  _SCIValueInit                   
+0     003f2cbe  _SCI_TX                         
+0     003f2a2b  _SPIRXINTA_ISR                  
+0     003f2a35  _SPIRXINTB_ISR                  
+0     003f2a30  _SPITXINTA_ISR                  
+0     003f2a3a  _SPITXINTB_ISR                  
+1     00009328  _STState                        
+0     003f2ce4  _SciCom                         
+1     0000931a  _SciReg                         
+1     00007050  _SciaRegs                       
+0     003f2130  _SendI2c_WithStop               
+0     003f2ae5  _ServiceDog                     
+0     003f3002  _SetDBGIER                      
+0     003f28da  _ShortOff                       
+0     003f2d78  _SlowP                          
+1     00007040  _SpiaRegs                       
+1     00007740  _SpibRegs                       
+0     003f2d56  _StateM                         
+0     003f27b4  _StateMErr                      
+0     003f26f4  _StateMInit                     
+0     003f2751  _StateMRise                     
+0     003f27b3  _StateMRun                      
+0     003f272e  _StateMWait                     
+0     003f2818  _SwOCP                          
+0     003f289b  _SwOTP                          
+0     003f2858  _SwOVP                          
+0     003f2877  _SwUVP                          
+0     003f24d2  _SysCtrlInit                    
+1     00007010  _SysCtrlRegs                    
+1     00000985  _SysPwrCtrlRegs                 
+0     003f29c7  _TINT0_ISR                      
+0     003f25c8  _TZInit                         
+0     003f6818  _Temper                         
+0     003f254d  _Timer0Init                     
+0     003f255f  _Timer1Init                     
+1     00009312  _TxData                         
+0     003f2ce3  _TxDataRecord                   
+1     00009300  _TxFlag                         
+0     003f299f  _USER10_ISR                     
+0     003f29a4  _USER11_ISR                     
+0     003f29a9  _USER12_ISR                     
+0     003f2972  _USER1_ISR                      
+0     003f2977  _USER2_ISR                      
+0     003f297c  _USER3_ISR                      
+0     003f2981  _USER4_ISR                      
+0     003f2986  _USER5_ISR                      
+0     003f298b  _USER6_ISR                      
+0     003f2990  _USER7_ISR                      
+0     003f2995  _USER8_ISR                      
+0     003f299a  _USER9_ISR                      
+0     00008046  _VLoopCtlPI                     
+0     003f2721  _ValInit                        
+0     003f2d1c  _VrefGet                        
+0     003f29cc  _WAKEINT_ISR                    
+0     003f2169  _WriteCmd                       
+0     003f217c  _WriteDat                       
+0     003f29b8  _XINT1_ISR                      
+0     003f29bd  _XINT2_ISR                      
+0     003f2aad  _XINT3_ISR                      
+1     00007070  _XIntruptRegs                   
+0     003f2bdd  _XtalOscSel                     
+1     00000350  __STACK_END                     
+abs   00000300  __STACK_SIZE                    
+1     00009350  ___TI_cleanup_ptr               
+1     00009352  ___TI_dtors_ptr                 
+1     0000934e  ___TI_enable_exit_profile_output
+abs   ffffffff  ___TI_pprof_out_hndl            
+abs   ffffffff  ___TI_prof_data_size            
+abs   ffffffff  ___TI_prof_data_start           
+abs   ffffffff  ___binit__                      
+abs   ffffffff  ___c_args__                     
+0     003f3008  ___cinit__                      
+0     003f3008  ___etext__                      
+abs   ffffffff  ___pinit__                      
+0     003f2000  ___text__                       
+0     003f2fd1  __args_main                     
+1     0000933e  __lock                          
+0     003f2ff2  __nop                           
+0     003f2fee  __register_lock                 
+0     003f2fea  __register_unlock               
+1     00000050  __stack                         
+0     003f3007  __system_post_cinit             
+0     003f3005  __system_pre_init               
+1     00009354  __unlock                        
+0     003f2ef0  _abort                          
+0     003f2e26  _c_int00                        
+0     003f2f90  _copy_in                        
+0     003f25fc  _ePWMDebugInit                  
+0     003f2ef2  _exit                           
+0     003f2464  _main                           
+0     003f2fb4  _memcpy                         
+0     003f23a9  _oled_pow                       
+0     003f2ac6  _rsvd_ISR                       
+abs   ffffffff  binit                           
+0     003f3008  cinit                           
+0     003f7ff6  code_start                      
+0     003f3008  etext                           
+abs   ffffffff  pinit                           
+
+
+GLOBAL SYMBOLS: SORTED BY Symbol Address 
+
+page  address   name                            
+----  -------   ----                            
+0     00008000  _ADCSample                      
+0     00008000  _RamfuncsRunStart               
+0     00008046  _VLoopCtlPI                     
+0     0000808c  _BurstCtl                       
+0     000080a4  _RegReflash                     
+0     000080cd  _FastProtection                 
+0     000080d4  _ISR_20US                       
+0     000080fd  _InitFlash                      
+0     00008118  _DSP28x_usDelay                 
+0     003f0000  _RamfuncsLoadStart              
+0     003f2000  .text                           
+0     003f2000  _OLEDShow                       
+0     003f2000  ___text__                       
+0     003f2130  _SendI2c_WithStop               
+0     003f2169  _WriteCmd                       
+0     003f217c  _WriteDat                       
+0     003f2190  _OLED_Init                      
+0     003f21ef  _MX_OLED_Init                   
+0     003f222e  _OLED_SetPos                    
+0     003f2242  _OLED_Fill                      
+0     003f2263  _OLED_CLS                       
+0     003f226c  _OLED_ON                        
+0     003f2276  _OLED_OFF                       
+0     003f2280  _OLED_ShowStr                   
+0     003f22f4  _OLED_ShowCN                    
+0     003f2325  _OLED_DrawBMP                   
+0     003f2350  _OLED_ShowChar                  
+0     003f23a9  _oled_pow                       
+0     003f23bb  _OLED_ShowNum                   
+0     003f23fb  _OLEDShowData                   
+0     003f2464  _main                           
+0     003f24d2  _SysCtrlInit                    
+0     003f254d  _Timer0Init                     
+0     003f255f  _Timer1Init                     
+0     003f2573  _EPWMInit                       
+0     003f25c8  _TZInit                         
+0     003f25fc  _ePWMDebugInit                  
+0     003f262d  _ADCInit                        
+0     003f2676  _GPIOInit                       
+0     003f2699  _SCIInit                        
+0     003f26c7  _I2CA_Init                      
+0     003f26f4  _StateMInit                     
+0     003f2707  _IoutOffsetCal                  
+0     003f2721  _ValInit                        
+0     003f272e  _StateMWait                     
+0     003f2751  _StateMRise                     
+0     003f27b3  _StateMRun                      
+0     003f27b4  _StateMErr                      
+0     003f27cd  _CanOutEn                       
+0     003f27df  _PFCokCheck                     
+0     003f27fc  _HwOpp                          
+0     003f2818  _SwOCP                          
+0     003f2858  _SwOVP                          
+0     003f2877  _SwUVP                          
+0     003f289b  _SwOTP                          
+0     003f28da  _ShortOff                       
+0     003f2918  _PWMEn                          
+0     003f2926  _PWMDis                         
+0     003f293a  _PWMDAC                         
+0     003f294f  _INT13_ISR                      
+0     003f2954  _INT14_ISR                      
+0     003f2959  _DATALOG_ISR                    
+0     003f295e  _RTOSINT_ISR                    
+0     003f2963  _EMUINT_ISR                     
+0     003f2968  _NMI_ISR                        
+0     003f296d  _ILLEGAL_ISR                    
+0     003f2972  _USER1_ISR                      
+0     003f2977  _USER2_ISR                      
+0     003f297c  _USER3_ISR                      
+0     003f2981  _USER4_ISR                      
+0     003f2986  _USER5_ISR                      
+0     003f298b  _USER6_ISR                      
+0     003f2990  _USER7_ISR                      
+0     003f2995  _USER8_ISR                      
+0     003f299a  _USER9_ISR                      
+0     003f299f  _USER10_ISR                     
+0     003f29a4  _USER11_ISR                     
+0     003f29a9  _USER12_ISR                     
+0     003f29ae  _ADCINT1_ISR                    
+0     003f29b3  _ADCINT2_ISR                    
+0     003f29b8  _XINT1_ISR                      
+0     003f29bd  _XINT2_ISR                      
+0     003f29c2  _ADCINT9_ISR                    
+0     003f29c7  _TINT0_ISR                      
+0     003f29cc  _WAKEINT_ISR                    
+0     003f29d1  _EPWM1_TZINT_ISR                
+0     003f29d6  _EPWM2_TZINT_ISR                
+0     003f29db  _EPWM3_TZINT_ISR                
+0     003f29e0  _EPWM4_TZINT_ISR                
+0     003f29e5  _EPWM5_TZINT_ISR                
+0     003f29ea  _EPWM6_TZINT_ISR                
+0     003f29ef  _EPWM7_TZINT_ISR                
+0     003f29f4  _EPWM1_INT_ISR                  
+0     003f29f9  _EPWM2_INT_ISR                  
+0     003f29fe  _EPWM3_INT_ISR                  
+0     003f2a03  _EPWM4_INT_ISR                  
+0     003f2a08  _EPWM5_INT_ISR                  
+0     003f2a0d  _EPWM6_INT_ISR                  
+0     003f2a12  _EPWM7_INT_ISR                  
+0     003f2a17  _ECAP1_INT_ISR                  
+0     003f2a1c  _HRCAP1_INT_ISR                 
+0     003f2a21  _HRCAP2_INT_ISR                 
+0     003f2a26  _EQEP1_INT_ISR                  
+0     003f2a2b  _SPIRXINTA_ISR                  
+0     003f2a30  _SPITXINTA_ISR                  
+0     003f2a35  _SPIRXINTB_ISR                  
+0     003f2a3a  _SPITXINTB_ISR                  
+0     003f2a3f  _I2CINT1A_ISR                   
+0     003f2a44  _I2CINT2A_ISR                   
+0     003f2a49  _SCIRXINTA_ISR                  
+0     003f2a4e  _SCITXINTA_ISR                  
+0     003f2a53  _LIN0INTA_ISR                   
+0     003f2a58  _LIN1INTA_ISR                   
+0     003f2a5d  _ECAN0INTA_ISR                  
+0     003f2a62  _ECAN1INTA_ISR                  
+0     003f2a67  _ADCINT3_ISR                    
+0     003f2a6c  _ADCINT4_ISR                    
+0     003f2a71  _ADCINT5_ISR                    
+0     003f2a76  _ADCINT6_ISR                    
+0     003f2a7b  _ADCINT7_ISR                    
+0     003f2a80  _ADCINT8_ISR                    
+0     003f2a85  _CLA1_INT1_ISR                  
+0     003f2a8a  _CLA1_INT2_ISR                  
+0     003f2a8f  _CLA1_INT3_ISR                  
+0     003f2a94  _CLA1_INT4_ISR                  
+0     003f2a99  _CLA1_INT5_ISR                  
+0     003f2a9e  _CLA1_INT6_ISR                  
+0     003f2aa3  _CLA1_INT7_ISR                  
+0     003f2aa8  _CLA1_INT8_ISR                  
+0     003f2aad  _XINT3_ISR                      
+0     003f2ab2  _LVF_ISR                        
+0     003f2ab7  _LUF_ISR                        
+0     003f2abc  _EMPTY_ISR                      
+0     003f2ac1  _PIE_RESERVED                   
+0     003f2ac6  _rsvd_ISR                       
+0     003f2acb  _InitSysCtrl                    
+0     003f2ae5  _ServiceDog                     
+0     003f2aef  _DisableDog                     
+0     003f2af7  _InitPll                        
+0     003f2b4c  _InitPeripheralClocks           
+0     003f2b88  _CsmUnlock                      
+0     003f2bb9  _IntOsc1Sel                     
+0     003f2bc9  _IntOsc2Sel                     
+0     003f2bdd  _XtalOscSel                     
+0     003f2bf9  _ExtOscSel                      
+0     003f2c0f  _MesRxCmd                       
+0     003f2c1e  _MesStore                       
+0     003f2c54  _FrameSent                      
+0     003f2c94  _FrameBuild                     
+0     003f2cbe  _SCI_TX                         
+0     003f2ce3  _TxDataRecord                   
+0     003f2ce4  _SciCom                         
+0     003f2cf4  _SCIValueInit                   
+0     003f2d1c  _VrefGet                        
+0     003f2d56  _StateM                         
+0     003f2d78  _SlowP                          
+0     003f2d81  _LEDShow                        
+0     003f2dcc  FS$$MPY                         
+0     003f2e26  _c_int00                        
+0     003f2e7a  _ISR_SCI                        
+0     003f2ec7  _ISR_200Hz                      
+0     003f2ef0  C$$EXIT                         
+0     003f2ef0  _abort                          
+0     003f2ef2  _exit                           
+0     003f2f19  FS$$TOL                         
+0     003f2f42  _InitPieCtrl                    
+0     003f2f61  _EnableInterrupts               
+0     003f2f6a  _InitPieVectTable               
+0     003f2f90  _copy_in                        
+0     003f2fb4  _memcpy                         
+0     003f2fd1  __args_main                     
+0     003f2fea  __register_unlock               
+0     003f2fee  __register_lock                 
+0     003f2ff2  __nop                           
+0     003f2ffb  _DSP28x_DisableInt              
+0     003f2fff  _DSP28x_RestoreInt              
+0     003f3002  _SetDBGIER                      
+0     003f3005  __system_pre_init               
+0     003f3007  __system_post_cinit             
+0     003f3008  ___cinit__                      
+0     003f3008  ___etext__                      
+0     003f3008  cinit                           
+0     003f3008  etext                           
+0     003f6000  _F8X16                          
+0     003f65f0  _F6x8                           
+0     003f6818  _Temper                         
+0     003f6a18  _PieVectTableInit               
+0     003f7ff6  code_start                      
+1     00000050  __stack                         
+1     00000350  __STACK_END                     
+1     00000880  _DevEmuRegs                     
+1     00000985  _SysPwrCtrlRegs                 
+1     00000a80  _FlashRegs                      
+1     00000ae0  _CsmRegs                        
+1     00000b00  _AdcResult                      
+1     00000c00  _CpuTimer0Regs                  
+1     00000c08  _CpuTimer1Regs                  
+1     00000c10  _CpuTimer2Regs                  
+1     00000ce0  _PieCtrlRegs                    
+1     00000d00  _EmuKey                         
+1     00000d00  _PieVectTable                   
+1     00000d01  _EmuBMode                       
+1     00000d02  _Flash_CallbackPtr              
+1     00000d04  _Flash_CPUScaleFactor           
+1     00001400  _Cla1Regs                       
+1     00006000  _ECanaRegs                      
+1     00006040  _ECanaLAMRegs                   
+1     00006080  _ECanaMOTSRegs                  
+1     000060c0  _ECanaMOTORegs                  
+1     00006100  _ECanaMboxes                    
+1     00006400  _Comp1Regs                      
+1     00006420  _Comp2Regs                      
+1     00006440  _Comp3Regs                      
+1     00006800  _EPwm1Regs                      
+1     00006840  _EPwm2Regs                      
+1     00006880  _EPwm3Regs                      
+1     000068c0  _EPwm4Regs                      
+1     00006900  _EPwm5Regs                      
+1     00006940  _EPwm6Regs                      
+1     00006980  _EPwm7Regs                      
+1     00006a00  _ECap1Regs                      
+1     00006ac0  _HRCap1Regs                     
+1     00006ae0  _HRCap2Regs                     
+1     00006b00  _EQep1Regs                      
+1     00006c00  _LinaRegs                       
+1     00006f80  _GpioCtrlRegs                   
+1     00006fc0  _GpioDataRegs                   
+1     00006fe0  _GpioIntRegs                    
+1     00007010  _SysCtrlRegs                    
+1     00007040  _SpiaRegs                       
+1     00007050  _SciaRegs                       
+1     00007060  _NmiIntruptRegs                 
+1     00007070  _XIntruptRegs                   
+1     00007100  _AdcRegs                        
+1     00007740  _SpibRegs                       
+1     00007900  _I2caRegs                       
+1     00008c01  _OledCnt                        
+1     00008c40  _F16x16                         
+1     00008ec0  _BMP1                           
+1     000092ce  _SADC                           
+1     000092e8  _CpuTimer1                      
+1     000092f0  _CpuTimer2                      
+1     000092f8  _CpuTimer0                      
+1     00009300  _TxFlag                         
+1     00009302  _PFCData                        
+1     00009306  _Frame2                         
+1     0000930c  _Frame1                         
+1     00009312  _TxData                         
+1     0000931a  _SciReg                         
+1     00009326  _OppFlag                        
+1     00009328  _STState                        
+1     00009329  _RsingInitFlag                  
+1     0000933c  _P1                             
+1     0000933d  _P0                             
+1     0000933e  __lock                          
+1     00009342  _DF                             
+1     00009346  _ID2DCtrValue                   
+1     0000934e  ___TI_enable_exit_profile_output
+1     00009350  ___TI_cleanup_ptr               
+1     00009352  ___TI_dtors_ptr                 
+1     00009354  __unlock                        
+1     003d7e80  _PartIdRegs                     
+1     003f7ff8  _CsmPwl                         
+abs   0000011c  _RamfuncsLoadSize               
+abs   00000300  __STACK_SIZE                    
+abs   ffffffff  ___TI_pprof_out_hndl            
+abs   ffffffff  ___TI_prof_data_size            
+abs   ffffffff  ___TI_prof_data_start           
+abs   ffffffff  ___binit__                      
+abs   ffffffff  ___c_args__                     
+abs   ffffffff  ___pinit__                      
+abs   ffffffff  binit                           
+abs   ffffffff  pinit                           
+
+[273 symbols]
